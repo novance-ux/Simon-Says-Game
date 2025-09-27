@@ -30,4 +30,5 @@ A simple memory game built with HTML, CSS, and JavaScript.
 
 
 
-![alt text](image.png)
+
+<img width="724" height="956" alt="image" src="https://github.com/user-attachments/assets/9f14e5c8-eedc-4338-9b4a-db69436993df" />
